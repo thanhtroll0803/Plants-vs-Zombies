@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 42f784a221dc41c4bb1ae186ffab16ae, type: 3}
+  m_Name: level 1
+  m_EditorClassIdentifier: 
+  levelName: Level1
+  timeLevel: 50
+  sunStart: 100
+  zombies:
+  - type: 0
+    timeSpawn: 3
+    countzombies: 1
+  - type: 0
+    timeSpawn: 6
+    countzombies: 2
+  - type: 0
+    timeSpawn: 10
+    countzombies: 3
+  waves:
+  - type: 00000000
+    countzombies: 5
+    timeSpawn: 20
+  - type: 00000000
+    countzombies: 10
+    timeSpawn: 35
